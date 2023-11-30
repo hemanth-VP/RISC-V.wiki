@@ -68,7 +68,7 @@ This sum resolves the branch address size issue by enabling the programme to hav
 
 ### Solution
 <br>
-* Observing the application of conditional branches yields the solution. Conditional branches typically branch to a neighbouring instruction because they are found in if statements and loops. For instance, in the SPEC benchmarks, over half of all conditional branches point to places that are fewer than 16 instructions away. 
-* Given that the address of the current instruction is contained in programme counter (PC) 241, we can branch within ±210 words of the instruction or jump within ±218 words of the instruction if we utilise the PC as the register to be added to the address. 
-* The PC is the best option in almost all loops and if statements are less than 210 words. PC-relative addressing is the term for this type of branch addressing.
+ Observing the application of conditional branches yields the solution. Conditional branches typically branch to a neighbouring instruction because they are found in if statements and loops. For instance, in the SPEC benchmarks, over half of all conditional branches point to places that are fewer than 16 instructions away. <br>
+ Given that the address of the current instruction is contained in programme counter (PC) 241, we can branch within ±210 words of the instruction or jump within ±218 words of the instruction if we utilise the PC as the register to be added to the address. <br>
+ The PC is the best option in almost all loops and if statements are less than 210 words. **PC-relative addressing** is the term for this type of branch addressing.
 
