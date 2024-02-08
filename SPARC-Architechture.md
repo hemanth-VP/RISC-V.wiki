@@ -26,8 +26,17 @@
 * Addition and subtraction are labeled as the main remaining mathematical operations. The languages LISP and Smalltalk were on the minds of the SPARC designers for a while, which had an impact on several of the features that have already been covered, such as register windows, conditional trap instructions, calls with 32-bit instruction addresses, and multiword arithmetic.
 
 ### what is LISP? and Smalltalk?
-![image](https://github.com/hemanth-VP/RISC-V/assets/114757994/0aaff0c1-e32e-496b-86e8-92e1a3500dbc)
+![image](https://github.com/hemanth-VP/RISC-V/assets/114757994/8e93ab89-9a05-41d6-95b5-f2d9fb4f5192)
 
+* LISP is a popular programming language, that was widely used during late 1950s. It was Designed to manipulate symbolic rather
+than numeric data.
+Programming in Lisp includes the following benefits:
+*  Lisp provides an interactive program development environment
+*  Lisp allows incremental compilation
+*  Lisp provides automatic memory management
+*  Lisp is an extensible language, allowing application 
+
+* Smalltalk was also one of the most popular languages for agile software development methods, rapid application development (RAD) or prototyping, and software design patterns. The highly productive environment provided by Smalltalk platforms made them ideal for rapid, iterative development.
 
 
 
