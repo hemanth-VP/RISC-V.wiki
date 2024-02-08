@@ -35,6 +35,7 @@ Programming in Lisp includes the following benefits:
 *  Lisp allows incremental compilation
 *  Lisp provides automatic memory management
 *  Lisp is an extensible language, allowing application 
+<br>
 
 * Smalltalk was also one of the most popular languages for agile software development methods, rapid application development (RAD) or prototyping, and software design patterns. The highly productive environment provided by Smalltalk platforms made them ideal for rapid, iterative development.
 
